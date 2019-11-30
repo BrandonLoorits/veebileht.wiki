@@ -18,10 +18,10 @@ Sellel kõrvallehel on olemas kõik pakutav kinnisvara koos nende objektide info
 ### Teine vaheleht(maaklerid)
 Sellel kõrvallehel on samuti logo ja pseudofirma nimi päises ja jaluses esinduste kontakt. Lisaks on keskel maaklerite nimed koos muu infoga ja piltidega. Ka navbar on lehtede vahel liikumiseks.
 ## Kasutatud materjal
-*Stackoverflow
-*Geeksforgeeks
-*W3schools
+* Stackoverflow
+* Geeksforgeeks
+* W3schools
 ## Valmistas raskusi
-*Sisu loomine(tekst ja pildid)
-*Vormistamine
-*Ühildamine
+* Sisu loomine(tekst ja pildid)
+* Vormistamine
+* Ühildamine
