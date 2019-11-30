@@ -1,27 +1,28 @@
 ## Projektist
 ###Valisime sellise teema veebilehe jaoks kuna:
-1. Me olime just otsinud endale kortereid
-2. Soovime kinnisvarasse investeerida tulevikus
-3. Me ei osanud ühtegi teemat valida
-4. Soovisime midagi humoorikat teha
-Veebileht ongi loodud pseudofirma najal, mille nimeks on Kolme Kuninga Kinnisvara, mis tegeleb kinnisvara müügiga. Maakleriteks oleme me ise ja kinnisvaraks on kõikke, mida hing ihaldada võiks. Veebilehel on olemas kõik info maaklerite,esinduste ja objektide kohta. Lisaks on ka veidi muid erinevaid lisasid, mis muudavad lehe huvitavamaks.
+1. Me olime just otsinud endale kortereid.
+2. Soovime tulevikus kinnisvarasse investeerida.
+3. Me ei osanud ühtegi teemat valida.
+4. Soovisime teha midagi humoorikat ja lõbusat.
+Veebileht ongi loodud pseudofirma najal, mille nimeks on Kolme Kuninga Kinnisvara, mis tegeleb kinnisvara müügiga. Meie kolm oleme maaklerid ja müüme kõike, mida hing ihaldada võiks. Veebilehel on olemas info maaklerite, esinduste ja objektide kohta. Lisaks on lõbusaks lugemiseks kajastatud ka lugusid kinnisvaraobjektidega.
 ## Tiim
 1. Patrik Pruunsild
 2. Brandon Loorits
 3. Tauno Tamm
 ## Ülesannete jaotused
-Iga meeskonna liige sai teha ühe lehe. Patrik tegi pealehe ja Brandon ning Tauno kõrvallehed. Kujunduse jaoks kasutasime kõik ühte CSS faili, et kujundus jääks samaks. Lisaks töötasime kõik selle nimel, et lehed ühilduksid ja oleksid kooskõlas omavahel. Jagasime kõik töö võrdselt ja ka kõik tegid võrdeslt tööd.
+Iga meeskonna liige sai teha ühe lehe. Patrik tegi pealehe ja Brandon ning Tauno kõrvallehed. Kujunduse jaoks kasutasime kõik ühist CSS-faili, et üldkujundus jääks samaks, kuid vahelehtede raames kasutati ka eraldiseisvaid CSS-faile. Lisaks töötasime kõik selle nimel, et lehed ühilduksid ja oleksid omavahel kooskõlas. Kõik tegid võrdselt palju tööd.
 ### Pealeht
-Pealehel nagu ka kõigil kõrvallehtedel on navbar, kust saab edasi liikuda kõrvallehtedele ja tagasi pealehele. Pealehe all on erinevaid tsitaate. Päises pseudofirma nimi ja logo ning juhised edasi liikumiseks. Lisaks on veel keskel slideshow-na jooksvad pildid kinnisvara objektidest.
-### Esimene vaheleht(objektid)
-Sellel kõrvallehel on olemas kõik pakutav kinnisvara koos nende objektide infoga. 
+Pealehel nagu ka kõigil kõrvallehtedel on navigatsiooniriba, kust saab edasi liikuda kõrvallehtedele ja tagasi pealehele. Pealehe jalamis leiab erinevaid tsitaate. Päises leidub pseudofirma nimi, logo ning juhised edasiliikumiseks. Lisaks on veel keskel slideshow-na jooksvad pildid kinnisvara objektidest. Slideshow peatub, kui kursor peale jätta.
+### Esimene vaheleht (objektid)
+Sellel kõrvallehel on olemas kõik pakutav kinnisvara koos vastava informatsiooniga. 
 ### Teine vaheleht(maaklerid)
-Sellel kõrvallehel on samuti logo ja pseudofirma nimi päises ja jaluses esinduste kontakt. Lisaks on keskel maaklerite nimed koos muu infoga ja piltidega. Ka navbar on lehtede vahel liikumiseks.
+Sellel kõrvallehel on jaluses esinduste kontaktandmed. Lisaks on keskel maaklerite nimed koos muu informatsiooni ja piltidega.
 ## Kasutatud materjal
 * Stackoverflow
 * Geeksforgeeks
 * W3schools
+* Netist leitud githubi projektid
 ## Valmistas raskusi
 * Sisu loomine(tekst ja pildid)
 * Vormistamine
-* Ühildamine
+* JavaScripti kasutavate lõikude paigutamine
